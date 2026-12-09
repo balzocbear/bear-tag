@@ -1,5 +1,7 @@
 # Bear Tag
 
+**Tag your girls, brand your bar.** 🐻
+
 Add the girls' names and the bar logo to your photos, then share. Works on Android, iPhone and PC, right in the browser.
 ใส่ชื่อน้องๆ และโลโก้บาร์ลงในรูป แล้วแชร์ได้เลย
 
