@@ -1,0 +1,212 @@
+[
+ {
+  "id": "kw-01",
+  "src": "assets/stickers/kw-01.png",
+  "name": "Waaah",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-02",
+  "src": "assets/stickers/kw-02.png",
+  "name": "Bisou",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-03",
+  "src": "assets/stickers/kw-03.png",
+  "name": "Mort de rire",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-04",
+  "src": "assets/stickers/kw-04.png",
+  "name": "Boude",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-05",
+  "src": "assets/stickers/kw-05.png",
+  "name": "Choquée",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-06",
+  "src": "assets/stickers/kw-06.png",
+  "name": "Timide",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-07",
+  "src": "assets/stickers/kw-07.png",
+  "name": "Peace",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-08",
+  "src": "assets/stickers/kw-08.png",
+  "name": "Finger heart",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-09",
+  "src": "assets/stickers/kw-09.png",
+  "name": "Dodo",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-10",
+  "src": "assets/stickers/kw-10.png",
+  "name": "Top",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-11",
+  "src": "assets/stickers/kw-11.png",
+  "name": "Cheers",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-12",
+  "src": "assets/stickers/kw-12.png",
+  "name": "Danse",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-13",
+  "src": "assets/stickers/kw-13.png",
+  "name": "Hmm",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-14",
+  "src": "assets/stickers/kw-14.png",
+  "name": "Stp",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-15",
+  "src": "assets/stickers/kw-15.png",
+  "name": "Wow",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-16",
+  "src": "assets/stickers/kw-16.png",
+  "name": "Sawasdee",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-17",
+  "src": "assets/stickers/kw-17.png",
+  "name": "Selfie",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-18",
+  "src": "assets/stickers/kw-18.png",
+  "name": "Câlin",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-19",
+  "src": "assets/stickers/kw-19.png",
+  "name": "OK",
+  "group": "kawaii"
+ },
+ {
+  "id": "kw-20",
+  "src": "assets/stickers/kw-20.png",
+  "name": "Call me",
+  "group": "kawaii"
+ },
+ {
+  "id": "bar-baba",
+  "src": "assets/stickers/bar-baba.png",
+  "name": "BaBa Bar"
+ },
+ {
+  "id": "bar-goodfellas",
+  "src": "assets/stickers/bar-goodfellas.png",
+  "name": "Good Fellas"
+ },
+ {
+  "id": "bar-oppa",
+  "src": "assets/stickers/bar-oppa.png",
+  "name": "Oppa Bar"
+ },
+ {
+  "id": "bar-tomcats",
+  "src": "assets/stickers/bar-tomcats.png",
+  "name": "Tomcat's"
+ },
+ {
+  "id": "bar-thepimp",
+  "src": "assets/stickers/bar-thepimp.png",
+  "name": "The PimP"
+ },
+ {
+  "id": "bar-onlyfuns",
+  "src": "assets/stickers/bar-onlyfuns.png",
+  "name": "OnlyFuns"
+ },
+ {
+  "id": "bar-soi6",
+  "src": "assets/stickers/bar-soi6.png",
+  "name": "Soi 6 Bar"
+ },
+ {
+  "id": "bar-bts",
+  "src": "assets/stickers/bar-bts.png",
+  "name": "BTS Bar"
+ },
+ {
+  "id": "th-girl",
+  "src": "assets/stickers/th-girl.png",
+  "name": "Thailand"
+ },
+ {
+  "id": "kr-girl",
+  "src": "assets/stickers/kr-girl.png",
+  "name": "Korea"
+ },
+ {
+  "id": "jp-girl",
+  "src": "assets/stickers/jp-girl.png",
+  "name": "Japan"
+ },
+ {
+  "id": "cn-girl",
+  "src": "assets/stickers/cn-girl.png",
+  "name": "China"
+ },
+ {
+  "id": "vn-girl",
+  "src": "assets/stickers/vn-girl.png",
+  "name": "Vietnam"
+ },
+ {
+  "id": "ph-girl",
+  "src": "assets/stickers/ph-girl.png",
+  "name": "Philippines"
+ },
+ {
+  "id": "wai",
+  "src": "assets/stickers/wai.png",
+  "name": "Sawasdee"
+ },
+ {
+  "id": "finger-heart",
+  "src": "assets/stickers/finger-heart.png",
+  "name": "Love"
+ },
+ {
+  "id": "cheers",
+  "src": "assets/stickers/cheers.png",
+  "name": "Cheers"
+ },
+ {
+  "id": "karaoke",
+  "src": "assets/stickers/karaoke.png",
+  "name": "Karaoke"
+ }
+]

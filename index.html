@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Pas de zoom involontaire (double-tap / focus des champs) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06060c">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bear Tag">
+  <meta name="application-name" content="Bear Tag">
+  <meta name="description" content="Tag the girls, add the bar logo, share. · ใส่ชื่อ ใส่โลโก้ แชร์">
+  <title>Bear Tag</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/app.css?v=4">
+</head>
+<body data-screen="">
+  <!-- Décor : halos néon animés (purement visuel) -->
+  <div class="bg" aria-hidden="true">
+    <span class="orb orb-blue"></span>
+    <span class="orb orb-pink"></span>
+    <span class="orb orb-cyan"></span>
+    <span class="bg-grid"></span>
+  </div>
+
+  <div class="app" id="app">
+
+    <!-- En-tête : mascotte animée + nom + bar choisi -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="mascot" id="mascot" aria-hidden="true"></span>
+        <span class="brand-name">Bear <b>Tag</b></span>
+      </div>
+      <button class="bar-chip" id="barChip" type="button" hidden aria-label="Change bar / เปลี่ยนบาร์">
+        <span class="bar-chip-dot" aria-hidden="true"></span>
+        <span class="bar-chip-name" id="barChipName"></span>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </header>
+
+    <main class="screens">
+
+      <!-- Écran 1 : choix du bar -->
+      <section class="screen screen-home" id="screenHome" hidden>
+        <div class="home-head">
+          <div class="hero-deco" aria-hidden="true">
+            <img class="deco d1" src="assets/stickers/kw-07.png" alt="">
+            <img class="deco d2" src="assets/stickers/kw-02.png" alt="">
+            <img class="deco d3" src="assets/stickers/kw-20.png" alt="">
+          </div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span>BaBa Group · Soi 6</span>
+          <h1 class="title title-hero">Choose your <em>bar</em><small>เลือกบาร์ของคุณ</small></h1>
+        </div>
+        <div class="bar-grid" id="barGrid"></div>
+      </section>
+
+      <!-- Écran 2 : ajout des photos -->
+      <section class="screen screen-photos" id="screenPhotos" hidden>
+        <div class="photos-card glass">
+          <img class="deco p1" src="assets/stickers/kw-11.png" alt="" aria-hidden="true">
+          <img class="deco p2" src="assets/stickers/kw-15.png" alt="" aria-hidden="true">
+          <div class="photos-hero">
+            <div class="photos-ring">
+              <div class="photos-bar" id="photosBar"></div>
+            </div>
+            <h1 class="title">Tag your girls<small>ใส่ชื่อน้องๆ ในรูป</small></h1>
+          </div>
+          <div class="photos-actions">
+            <button class="btn btn-primary btn-xl" id="btnAddPhotos" type="button">
+              <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="9" cy="10" r="1.8" fill="currentColor"/><path d="M4 17l5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+              <span>Add photos<small>เพิ่มรูป</small></span>
+            </button>
+            <button class="btn btn-ghost btn-lg" id="btnCamera" type="button">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+              <span>Take photo<small>ถ่ายรูป</small></span>
+            </button>
+          </div>
+          <ol class="steps" aria-label="How it works">
+            <li><b>1</b><span>Photo<small>รูป</small></span></li>
+            <li><b>2</b><span>Names<small>ชื่อ</small></span></li>
+            <li><b>3</b><span>Share<small>แชร์</small></span></li>
+          </ol>
+        </div>
+        <p class="privacy">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 10V7.5a4 4 0 018 0V10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+          Photos stay on your phone · รูปอยู่ในเครื่องเท่านั้น
+        </p>
+      </section>
+
+      <!-- Écran 3 : éditeur (2 colonnes sur PC) -->
+      <section class="screen screen-editor" id="screenEditor" hidden>
+        <div class="editor-main">
+          <div class="stage-wrap" id="stageWrap">
+            <div class="stage" id="stage">
+              <img class="stage-photo" id="stagePhoto" alt="" draggable="false">
+              <img class="stage-logo" id="stageLogo" alt="" draggable="false" hidden>
+              <div class="stage-layer" id="stageLayer"></div>
+              <!-- Stickers : au-dessus des étiquettes, seuls les stickers captent les taps -->
+              <div class="stage-stickers" id="stageStickers"></div>
+            </div>
+            <div class="faces-pill" id="facesPill" hidden>
+              <span class="spinner" aria-hidden="true"></span>
+              <span>Finding faces… · กำลังหาใบหน้า</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="editor-side">
+          <div class="side-head">
+            <span class="side-logo" id="sideLogo"></span>
+            <div>
+              <div class="side-bar" id="sideBarName"></div>
+              <div class="side-tip">Tap <b>+</b> under a face to add a name<small>แตะ + ใต้ใบหน้าเพื่อใส่ชื่อ</small></div>
+            </div>
+          </div>
+
+          <div class="tools">
+            <!-- Logo du bar ou QR du live YouTube -->
+            <div class="tool-group">
+              <span class="side-label">Corner · มุมรูป</span>
+              <div class="mode-switch" id="modeSwitch" role="tablist">
+                <span class="mode-thumb" aria-hidden="true"></span>
+                <button type="button" data-mode="logo">Logo<small>โลโก้</small></button>
+                <button type="button" data-mode="live"><span class="live-dot"></span>Live<small>ไลฟ์</small></button>
+              </div>
+            </div>
+            <div class="tool-group">
+              <span class="side-label">Fun · ตกแต่ง</span>
+              <button class="btn btn-sticker" id="btnStickers" type="button">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 2.8l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z" fill="currentColor"/></svg>
+                <span>Stickers<small>สติกเกอร์</small></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="strip-wrap">
+            <span class="side-label">Photos · รูป</span>
+            <div class="strip" id="strip"></div>
+          </div>
+
+          <!-- Barre d'actions -->
+          <div class="actions">
+            <div class="actions-row actions-all" id="actionsAll" hidden>
+              <button class="btn btn-soft" id="btnDownloadAll" type="button">
+                <span>Download all<small>ดาวน์โหลดทั้งหมด</small></span>
+              </button>
+              <button class="btn btn-soft btn-pink-soft" id="btnShareAll" type="button">
+                <span>Share all<small>แชร์ทั้งหมด</small></span>
+              </button>
+            </div>
+            <div class="actions-row">
+              <button class="btn btn-primary btn-grow" id="btnDownload" type="button">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Download<small>ดาวน์โหลด</small></span>
+              </button>
+              <button class="btn btn-pink" id="btnShare" type="button">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="18" cy="5.5" r="2.6" fill="currentColor"/><circle cx="6" cy="12" r="2.6" fill="currentColor"/><circle cx="18" cy="18.5" r="2.6" fill="currentColor"/><path d="M8.3 10.8l7.4-4M8.3 13.2l7.4 4" stroke="currentColor" stroke-width="2.2"/></svg>
+                <span>Share<small>แชร์</small></span>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Entrées fichiers cachées -->
+    <input type="file" id="fileInput" accept="image/*" multiple hidden>
+    <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+  <script>
+    // Service worker : seulement en https ou localhost, échec silencieux
+    (function () {
+      try {
+        var h = location.hostname;
+        var local = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '::1';
+        if ('serviceWorker' in navigator && (location.protocol === 'https:' || local)) {
+          window.addEventListener('load', function () {
+            try { navigator.serviceWorker.register('sw.js').catch(function () {}); } catch (e) {}
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
