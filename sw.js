@@ -3,7 +3,7 @@
 // - ressources externes (Google Fonts, MediaPipe) : network-first + cache runtime
 // - photos : JAMAIS mises en cache (blob:/data: ignorés, et seuls les fichiers de l'app sont stockés)
 
-const VERSION = 'v4';
+const VERSION = 'v5';
 const SHELL_CACHE = `babatag-shell-${VERSION}`;
 const RUNTIME_CACHE = `babatag-runtime-${VERSION}`;
 
